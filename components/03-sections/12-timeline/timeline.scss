@@ -75,7 +75,8 @@ h3.timeline-alt-section-header {
   >.card {
       --bs-card-border-radius: 0;
       --bs-card-border-width:0;
-      border-left: solid 3px $blue;
+      --bs-card-border-color: #{$blue};
+      border-left: solid 3px;
       >.card-body {
           background-color: #f2f2f2;
           & ul>li {
@@ -133,7 +134,7 @@ h3.timeline-alt-section-header {
   >.card {
       --bs-card-border-radius: 0;
       --bs-card-border-width:4px;
-      --bs-card-border-color: $blue;
+      --bs-card-border-color: #{$white-b};
       border-left: solid 4px $blue;
       >.card-body {
           background-color: $white-b;
@@ -349,7 +350,7 @@ h3.timeline-alt-section-header {
     >.card {
       --bs-card-border-radius: 0;
       --bs-card-border-width:4px;
-      --bs-card-border-color: $orange;
+      --bs-card-border-color: #{$grey};
       border-left: solid 4px $orange;
       >.card-body {
         background-color: $grey;
