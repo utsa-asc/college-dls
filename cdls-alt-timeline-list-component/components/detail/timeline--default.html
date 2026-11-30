@@ -463,7 +463,8 @@
   &gt;<span class="hljs-selector-class">.card</span> {
       --bs-card-<span class="hljs-attribute">border-radius</span>: <span class="hljs-number">0</span>;
       --bs-card-<span class="hljs-attribute">border-width</span>:<span class="hljs-number">0</span>;
-      <span class="hljs-attribute">border-left</span>: solid <span class="hljs-number">3px</span> <span class="hljs-variable">$blue</span>;
+      --bs-card-<span class="hljs-attribute">border-color</span>: #{<span class="hljs-variable">$blue</span>};
+      <span class="hljs-attribute">border-left</span>: solid <span class="hljs-number">3px</span>;
       &gt;<span class="hljs-selector-class">.card-body</span> {
           <span class="hljs-attribute">background-color</span>: <span class="hljs-number">#f2f2f2</span>;
           &amp; <span class="hljs-selector-tag">ul</span>&gt;<span class="hljs-selector-tag">li</span> {
@@ -521,7 +522,7 @@
   &gt;<span class="hljs-selector-class">.card</span> {
       --bs-card-<span class="hljs-attribute">border-radius</span>: <span class="hljs-number">0</span>;
       --bs-card-<span class="hljs-attribute">border-width</span>:<span class="hljs-number">4px</span>;
-      --bs-card-<span class="hljs-attribute">border-color</span>: <span class="hljs-variable">$blue</span>;
+      --bs-card-<span class="hljs-attribute">border-color</span>: #{<span class="hljs-variable">$white-b</span>};
       <span class="hljs-attribute">border-left</span>: solid <span class="hljs-number">4px</span> <span class="hljs-variable">$blue</span>;
       &gt;<span class="hljs-selector-class">.card-body</span> {
           <span class="hljs-attribute">background-color</span>: <span class="hljs-variable">$white-b</span>;
@@ -630,37 +631,9 @@
   <span class="hljs-selector-tag">h3</span><span class="hljs-selector-class">.timeline-section-header</span> {
     <span class="hljs-attribute">color</span>: <span class="hljs-variable">$white</span>;
   }
-  <span class="hljs-selector-class">.timeline-banner-start</span> {
-    <span class="hljs-attribute">padding</span>: <span class="hljs-number">15px</span> <span class="hljs-number">15px</span> <span class="hljs-number">10px</span> <span class="hljs-number">20px</span>;
-    <span class="hljs-attribute">background-color</span>: <span class="hljs-variable">$blue</span>;
-    <span class="hljs-attribute">margin-bottom</span>: <span class="hljs-number">20px</span>;
-    <span class="hljs-attribute">margin-top</span>: <span class="hljs-number">20px</span>;
-    <span class="hljs-attribute">display</span>: block;
-    <span class="hljs-attribute">position</span>: relative;
-    <span class="hljs-attribute">z-index</span>: <span class="hljs-number">10</span>;
-    <span class="hljs-attribute">width</span>: <span class="hljs-number">102%</span>;
-    <span class="hljs-attribute">left</span>: -<span class="hljs-number">2%</span>;
-    &gt;<span class="hljs-selector-tag">h3</span> {
-        <span class="hljs-attribute">color</span>: <span class="hljs-variable">$white</span>;
-        <span class="hljs-attribute">font-size</span>: <span class="hljs-number">1.5rem</span>;
-        <span class="hljs-attribute">margin-bottom</span>: <span class="hljs-number">5px</span>;
-    }
-  }
+  <span class="hljs-selector-class">.timeline-banner-start</span>,
   <span class="hljs-selector-class">.timeline-banner-end</span> {
-      <span class="hljs-attribute">padding</span>: <span class="hljs-number">15px</span> <span class="hljs-number">15px</span> <span class="hljs-number">10px</span> <span class="hljs-number">20px</span>;
-      <span class="hljs-attribute">background-color</span>: <span class="hljs-variable">$blue</span>;
-      <span class="hljs-attribute">margin-bottom</span>: <span class="hljs-number">20px</span>;
-      <span class="hljs-attribute">margin-top</span>: <span class="hljs-number">10px</span>;
-      <span class="hljs-attribute">display</span>: block;
-      <span class="hljs-attribute">position</span>: relative;
-      <span class="hljs-attribute">z-index</span>: <span class="hljs-number">10</span>;
-      <span class="hljs-attribute">width</span>: <span class="hljs-number">102%</span>;
-      <span class="hljs-attribute">left</span>: -<span class="hljs-number">2%</span>;
-      &gt;<span class="hljs-selector-tag">h3</span> {
-          <span class="hljs-attribute">color</span>: <span class="hljs-variable">$white</span>;
-          <span class="hljs-attribute">font-size</span>: <span class="hljs-number">1.5rem</span>;
-          <span class="hljs-attribute">margin-bottom</span>: <span class="hljs-number">5px</span>;
-      }
+    <span class="hljs-attribute">background-color</span>: <span class="hljs-variable">$blue</span>;
   }
   <span class="hljs-selector-class">.main-timeline</span><span class="hljs-selector-pseudo">::after</span> {
     <span class="hljs-attribute">border</span>: solid <span class="hljs-number">2px</span> <span class="hljs-variable">$white</span>;
@@ -693,72 +666,35 @@
     <span class="hljs-attribute">color</span>: <span class="hljs-variable">$blue</span>;
   }
   
-  <span class="hljs-comment">/* Alt Timeline DM styles */</span>
-  <span class="hljs-selector-class">.main-timeline-alt</span> {
-    <span class="hljs-attribute">position</span>: relative;
-    <span class="hljs-attribute">max-width</span>: <span class="hljs-number">100%</span>;
-    <span class="hljs-attribute">margin</span>: <span class="hljs-number">0</span> auto;
-    <span class="hljs-comment">/* The vertical line */</span>
-    &amp;<span class="hljs-selector-pseudo">::after</span> {
-      <span class="hljs-attribute">content</span>: <span class="hljs-string">&quot;&quot;</span>;
-      <span class="hljs-attribute">position</span>: absolute;
-      <span class="hljs-attribute">width</span>: <span class="hljs-number">4px</span>;
-      <span class="hljs-attribute">top</span>: <span class="hljs-number">0</span>;
-      <span class="hljs-attribute">bottom</span>: <span class="hljs-number">0</span>;
-      <span class="hljs-attribute">left</span>: <span class="hljs-number">0</span>;
-      <span class="hljs-attribute">margin-left</span>: -<span class="hljs-number">3px</span>;
-      <span class="hljs-attribute">background-image</span>: repeating-linear-gradient(
-        to bottom,
-        <span class="hljs-variable">$orange</span> <span class="hljs-number">0px</span>,
-        <span class="hljs-variable">$orange</span> <span class="hljs-number">7px</span>,     /* Dash length */
-        transparent <span class="hljs-number">7px</span>,
-        transparent <span class="hljs-number">15px</span>  /* <span class="hljs-number">18px</span> - <span class="hljs-number">10px</span> = <span class="hljs-number">8px</span> gap between dashes */
-      );
-    }
+  <span class="hljs-comment">/* Alt Timeline DM styles: colors only, layout comes from the light rules */</span>
+  <span class="hljs-comment">/* The vertical line (the gradient has to be restated to change its color) */</span>
+  <span class="hljs-selector-class">.main-timeline-alt</span><span class="hljs-selector-pseudo">::after</span> {
+    <span class="hljs-attribute">background-image</span>: repeating-linear-gradient(
+      to bottom,
+      <span class="hljs-variable">$orange</span> <span class="hljs-number">0px</span>,
+      <span class="hljs-variable">$orange</span> <span class="hljs-number">7px</span>,
+      transparent <span class="hljs-number">7px</span>,
+      transparent <span class="hljs-number">15px</span>
+    );
   }
 
-  <span class="hljs-comment">/* Container around content */</span>
   <span class="hljs-selector-class">.timeline-alt</span> {
-    <span class="hljs-attribute">position</span>: relative;
-    <span class="hljs-attribute">background-color</span>: inherit;
-    <span class="hljs-attribute">width</span>: <span class="hljs-number">100%</span>;
     <span class="hljs-comment">/* Square markers on the timeline */</span>
     &amp;<span class="hljs-selector-pseudo">::after</span> {
-      <span class="hljs-attribute">content</span>: <span class="hljs-string">&quot;&quot;</span>;
-      <span class="hljs-attribute">position</span>: absolute;
-      <span class="hljs-attribute">width</span>: <span class="hljs-number">12px</span>;
-      <span class="hljs-attribute">height</span>: <span class="hljs-number">12px</span>;
-      <span class="hljs-attribute">right</span>: <span class="hljs-number">1ch</span>;
       <span class="hljs-attribute">background-color</span>: <span class="hljs-variable">$orange</span>;
-      <span class="hljs-attribute">top</span>: <span class="hljs-number">24px</span>;
-      <span class="hljs-attribute">border-radius</span>: <span class="hljs-number">10%</span>;
-      <span class="hljs-attribute">z-index</span>: <span class="hljs-number">1</span>;
     }
     &gt;<span class="hljs-selector-class">.card</span> {
-      --bs-card-<span class="hljs-attribute">border-radius</span>: <span class="hljs-number">0</span>;
-      --bs-card-<span class="hljs-attribute">border-width</span>:<span class="hljs-number">4px</span>;
-      --bs-card-<span class="hljs-attribute">border-color</span>: <span class="hljs-variable">$orange</span>;
-      <span class="hljs-attribute">border-left</span>: solid <span class="hljs-number">4px</span> <span class="hljs-variable">$orange</span>;
+      --bs-card-<span class="hljs-attribute">border-color</span>: #{<span class="hljs-variable">$grey</span>};
+      <span class="hljs-attribute">border-left-color</span>: <span class="hljs-variable">$orange</span>;
       &gt;<span class="hljs-selector-class">.card-body</span> {
         <span class="hljs-attribute">background-color</span>: <span class="hljs-variable">$grey</span>;
-        &amp; <span class="hljs-selector-tag">ul</span>&gt;<span class="hljs-selector-tag">li</span> {
-            <span class="hljs-attribute">margin-bottom</span>: <span class="hljs-number">6px</span>;
-            <span class="hljs-attribute">font-weight</span>: <span class="hljs-number">600</span>;
-            <span class="hljs-attribute">font-size</span>: .<span class="hljs-number">9rem</span>;
-            <span class="hljs-attribute">color</span>: <span class="hljs-variable">$blue</span>;
-            &amp;<span class="hljs-selector-pseudo">::marker</span> {
-              <span class="hljs-attribute">color</span>: <span class="hljs-variable">$orange-a11y</span>;
-            }
-        }
-        &amp; <span class="hljs-selector-tag">p</span> {
-          <span class="hljs-attribute">color</span>: <span class="hljs-variable">$blue</span>;
-          <span class="hljs-attribute">font-size</span>: .<span class="hljs-number">95rem</span>;
-        }
+        &amp; <span class="hljs-selector-tag">ul</span>&gt;<span class="hljs-selector-tag">li</span>,
+        &amp; <span class="hljs-selector-tag">p</span>,
         &amp; <span class="hljs-selector-tag">a</span> {
           <span class="hljs-attribute">color</span>: <span class="hljs-variable">$blue</span>;
-          &amp;<span class="hljs-selector-pseudo">:hover</span> {
-            <span class="hljs-attribute">color</span>: <span class="hljs-variable">$orange-a11y</span>;
-          }
+        }
+        &amp; <span class="hljs-selector-tag">a</span><span class="hljs-selector-pseudo">:hover</span> {
+          <span class="hljs-attribute">color</span>: <span class="hljs-variable">$orange-a11y</span>;
         }
       }
     }
@@ -766,14 +702,7 @@
 
   <span class="hljs-comment">/* Arrows pointing left */</span>
   <span class="hljs-selector-class">.timeline-right-alt</span><span class="hljs-selector-pseudo">::before</span> {
-    <span class="hljs-attribute">content</span>: <span class="hljs-string">&quot; &quot;</span>;
-    <span class="hljs-attribute">position</span>: absolute;
-    <span class="hljs-attribute">top</span>: <span class="hljs-number">18px</span>;
-    <span class="hljs-attribute">z-index</span>: <span class="hljs-number">1</span>;
-    <span class="hljs-attribute">left</span>: <span class="hljs-number">25px</span>;
-    <span class="hljs-attribute">border</span>: medium solid <span class="hljs-variable">$orange</span>;
-    <span class="hljs-attribute">border-width</span>: <span class="hljs-number">12px</span> <span class="hljs-number">15px</span> <span class="hljs-number">12px</span> <span class="hljs-number">0</span>;
-    <span class="hljs-attribute">border-color</span>: transparent <span class="hljs-variable">$orange</span> transparent transparent;
+    <span class="hljs-attribute">border-right-color</span>: <span class="hljs-variable">$orange</span>;
   }
 }
 <span class="hljs-comment">/* Dark Mode - Timeline END */</span>
@@ -821,7 +750,7 @@
                 </li>
                 <li class="Meta-item">
                     <strong class="Meta-key">Size:</strong>
-                    <span class="Meta-value">8.6 KB</span>
+                    <span class="Meta-value">7 KB</span>
                 </li>
             </ul>
         </div>
@@ -4149,8 +4078,8 @@
                     <dt class="Tree-asideTerm">Built on:</dt>
                     <dd class="Tree-asideDescription">
                         
-                            <time datetime="2026-11-19T20:28:40.203Z">
-                                11/19/2026
+                            <time datetime="2026-11-30T23:12:03.032Z">
+                                11/30/2026
                             </time>
                         
                     </dd>

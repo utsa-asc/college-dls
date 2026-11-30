@@ -75,7 +75,8 @@ h3.timeline-alt-section-header {
   >.card {
       --bs-card-border-radius: 0;
       --bs-card-border-width:0;
-      border-left: solid 3px $blue;
+      --bs-card-border-color: #{$blue};
+      border-left: solid 3px;
       >.card-body {
           background-color: #f2f2f2;
           & ul>li {
@@ -133,7 +134,7 @@ h3.timeline-alt-section-header {
   >.card {
       --bs-card-border-radius: 0;
       --bs-card-border-width:4px;
-      --bs-card-border-color: $blue;
+      --bs-card-border-color: #{$white-b};
       border-left: solid 4px $blue;
       >.card-body {
           background-color: $white-b;
@@ -242,37 +243,9 @@ h3.timeline-alt-section-header {
   h3.timeline-section-header {
     color: $white;
   }
-  .timeline-banner-start {
-    padding: 15px 15px 10px 20px;
-    background-color: $blue;
-    margin-bottom: 20px;
-    margin-top: 20px;
-    display: block;
-    position: relative;
-    z-index: 10;
-    width: 102%;
-    left: -2%;
-    >h3 {
-        color: $white;
-        font-size: 1.5rem;
-        margin-bottom: 5px;
-    }
-  }
+  .timeline-banner-start,
   .timeline-banner-end {
-      padding: 15px 15px 10px 20px;
-      background-color: $blue;
-      margin-bottom: 20px;
-      margin-top: 10px;
-      display: block;
-      position: relative;
-      z-index: 10;
-      width: 102%;
-      left: -2%;
-      >h3 {
-          color: $white;
-          font-size: 1.5rem;
-          margin-bottom: 5px;
-      }
+    background-color: $blue;
   }
   .main-timeline::after {
     border: solid 2px $white;
@@ -305,72 +278,35 @@ h3.timeline-alt-section-header {
     color: $blue;
   }
   
-  /* Alt Timeline DM styles */
-  .main-timeline-alt {
-    position: relative;
-    max-width: 100%;
-    margin: 0 auto;
-    /* The vertical line */
-    &::after {
-      content: "";
-      position: absolute;
-      width: 4px;
-      top: 0;
-      bottom: 0;
-      left: 0;
-      margin-left: -3px;
-      background-image: repeating-linear-gradient(
-        to bottom,
-        $orange 0px,
-        $orange 7px,     /* Dash length */
-        transparent 7px,
-        transparent 15px  /* 18px - 10px = 8px gap between dashes */
-      );
-    }
+  /* Alt Timeline DM styles: colors only, layout comes from the light rules */
+  /* The vertical line (the gradient has to be restated to change its color) */
+  .main-timeline-alt::after {
+    background-image: repeating-linear-gradient(
+      to bottom,
+      $orange 0px,
+      $orange 7px,
+      transparent 7px,
+      transparent 15px
+    );
   }
 
-  /* Container around content */
   .timeline-alt {
-    position: relative;
-    background-color: inherit;
-    width: 100%;
     /* Square markers on the timeline */
     &::after {
-      content: "";
-      position: absolute;
-      width: 12px;
-      height: 12px;
-      right: 1ch;
       background-color: $orange;
-      top: 24px;
-      border-radius: 10%;
-      z-index: 1;
     }
     >.card {
-      --bs-card-border-radius: 0;
-      --bs-card-border-width:4px;
-      --bs-card-border-color: $orange;
-      border-left: solid 4px $orange;
+      --bs-card-border-color: #{$grey};
+      border-left-color: $orange;
       >.card-body {
         background-color: $grey;
-        & ul>li {
-            margin-bottom: 6px;
-            font-weight: 600;
-            font-size: .9rem;
-            color: $blue;
-            &::marker {
-              color: $orange-a11y;
-            }
-        }
-        & p {
-          color: $blue;
-          font-size: .95rem;
-        }
+        & ul>li,
+        & p,
         & a {
           color: $blue;
-          &:hover {
-            color: $orange-a11y;
-          }
+        }
+        & a:hover {
+          color: $orange-a11y;
         }
       }
     }
@@ -378,14 +314,7 @@ h3.timeline-alt-section-header {
 
   /* Arrows pointing left */
   .timeline-right-alt::before {
-    content: " ";
-    position: absolute;
-    top: 18px;
-    z-index: 1;
-    left: 25px;
-    border: medium solid $orange;
-    border-width: 12px 15px 12px 0;
-    border-color: transparent $orange transparent transparent;
+    border-right-color: $orange;
   }
 }
 /* Dark Mode - Timeline END */
