@@ -36,7 +36,7 @@
     "magnific-popup": "^1.2.0",
     "minimist": "^1.2.7",
     "moment": "^2.31.0",
-    "temporal-polyfill": "^1.0.1",
+    "temporal-polyfill": "^1.0.9",
     "tom-select": "^2.4.3"
   },
   "devDependencies": {
@@ -46,7 +46,7 @@
     "cssnano": "^5.1.14",
     "del": "^2.2.2",
     "git-rev-sync": "^3.0.2",
-    "gulp": "^4.0.2",
+    "gulp": "^5.0.1",
     "gulp-better-rollup": "^4.0.1",
     "gulp-cssnano": "^2.1.3",
     "gulp-header": "^2.0.9",
@@ -69,5 +69,10 @@
       "rollup": "^1||^2||^3"
     },
     "lodash": "^4.18.1"
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.5.1": true,
+    "core-js@2.6.12": true,
+    "fsevents@2.3.3": true
   }
 }
