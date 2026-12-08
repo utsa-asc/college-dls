@@ -261,6 +261,20 @@
 <span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
     <span class="hljs-comment">&lt;!-- Body Wrapper --&gt;</span>
 
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span>&gt;</span><span class="javascript">
+        <span class="hljs-comment">// Fractal UI only: inside the detail pane&#x27;s iframe, open links to other</span>
+        <span class="hljs-comment">// previews as their detail pages so the sidebar and code tabs follow.</span>
+        <span class="hljs-comment">// Standalone previews (and Cascade, which doesn&#x27;t use this layout) are unaffected.</span>
+        <span class="hljs-keyword">if</span> (<span class="hljs-built_in">window</span>.self !== <span class="hljs-built_in">window</span>.top) {
+            <span class="hljs-built_in">document</span>.addEventListener(<span class="hljs-string">&#x27;click&#x27;</span>, <span class="hljs-function"><span class="hljs-keyword">function</span>(<span class="hljs-params">e</span>) </span>{
+                <span class="hljs-keyword">var</span> a = e.target.closest(<span class="hljs-string">&#x27;a[href]&#x27;</span>);
+                <span class="hljs-keyword">if</span> (!a || e.defaultPrevented || e.button !== <span class="hljs-number">0</span> || e.metaKey || e.ctrlKey || e.shiftKey) <span class="hljs-keyword">return</span>;
+                <span class="hljs-keyword">if</span> (a.origin !== location.origin || a.pathname.indexOf(<span class="hljs-string">&#x27;/components/preview/&#x27;</span>) === -<span class="hljs-number">1</span>) <span class="hljs-keyword">return</span>;
+                e.preventDefault();
+                <span class="hljs-built_in">window</span>.top.location.href = a.href.replace(<span class="hljs-string">&#x27;/components/preview/&#x27;</span>, <span class="hljs-string">&#x27;/components/detail/&#x27;</span>);
+            });
+        }
+    </span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
     <span class="hljs-comment">&lt;!-- DO NOT EDIT BELOW THIS POINT --&gt;</span>
     <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;../../college-dls/js/bundle/college-dls-umd.js&quot;</span> <span class="hljs-attr">type</span>=<span class="hljs-string">&quot;text/javascript&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
     <span class="hljs-comment">&lt;!-- DO NOT EDIT --&gt;</span>
@@ -305,6 +319,20 @@
 <span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
    <span class="hljs-comment">&lt;!-- Body Wrapper --&gt;</span>
    </span><span class="hljs-template-variable">{{{ <span class="hljs-name"><span class="hljs-builtin-name">yield</span></span> }}}</span><span class="xml">
+   <span class="hljs-tag">&lt;<span class="hljs-name">script</span>&gt;</span><span class="javascript">
+      <span class="hljs-comment">// Fractal UI only: inside the detail pane&#x27;s iframe, open links to other</span>
+      <span class="hljs-comment">// previews as their detail pages so the sidebar and code tabs follow.</span>
+      <span class="hljs-comment">// Standalone previews (and Cascade, which doesn&#x27;t use this layout) are unaffected.</span>
+      <span class="hljs-keyword">if</span> (<span class="hljs-built_in">window</span>.self !== <span class="hljs-built_in">window</span>.top) {
+         <span class="hljs-built_in">document</span>.addEventListener(<span class="hljs-string">&#x27;click&#x27;</span>, <span class="hljs-function"><span class="hljs-keyword">function</span> (<span class="hljs-params">e</span>) </span>{
+            <span class="hljs-keyword">var</span> a = e.target.closest(<span class="hljs-string">&#x27;a[href]&#x27;</span>);
+            <span class="hljs-keyword">if</span> (!a || e.defaultPrevented || e.button !== <span class="hljs-number">0</span> || e.metaKey || e.ctrlKey || e.shiftKey) <span class="hljs-keyword">return</span>;
+            <span class="hljs-keyword">if</span> (a.origin !== location.origin || a.pathname.indexOf(<span class="hljs-string">&#x27;/components/preview/&#x27;</span>) === -<span class="hljs-number">1</span>) <span class="hljs-keyword">return</span>;
+            e.preventDefault();
+            <span class="hljs-built_in">window</span>.top.location.href = a.href.replace(<span class="hljs-string">&#x27;/components/preview/&#x27;</span>, <span class="hljs-string">&#x27;/components/detail/&#x27;</span>);
+         });
+      }
+   </span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
    <span class="hljs-comment">&lt;!-- DO NOT EDIT BELOW THIS POINT --&gt;</span>
    <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;</span></span></span><span class="hljs-template-variable">{{ <span class="hljs-name">path</span> <span class="hljs-string">&#x27;/college-dls/js/bundle/college-dls-umd.js&#x27;</span> }}</span><span class="xml"><span class="hljs-tag"><span class="hljs-string">&quot;</span> <span class="hljs-attr">type</span>=<span class="hljs-string">&quot;text/javascript&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
    </span><span class="hljs-comment">{{!-- &lt;script src=&quot;{{ path &#x27;/college-dls/js/back-to-top.js&#x27; }}&quot; type=&quot;text/javascript&quot;&gt;&lt;/script&gt; --}}</span><span class="xml">
@@ -3520,8 +3548,8 @@
                     <dt class="Tree-asideTerm">Built on:</dt>
                     <dd class="Tree-asideDescription">
                         
-                            <time datetime="2026-12-02T17:08:59.656Z">
-                                12/2/2026
+                            <time datetime="2026-12-08T20:15:19.869Z">
+                                12/8/2026
                             </time>
                         
                     </dd>
