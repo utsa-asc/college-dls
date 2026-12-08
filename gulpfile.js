@@ -131,7 +131,7 @@ function stylesMin() {
 
 // Optimize images before Fractal grabs them for its build
 function images() {
-    return src('public/utsa/images/**/*', { since: lastRun(images) })
+    return src('public/utsa/images/**/*', { since: lastRun(images), encoding: false })
     // .pipe(imagemin())
     .pipe(dest('public/utsa/images'));
 }
@@ -140,7 +140,7 @@ function images() {
 // Task: Need to find or create plugin to optimize fonts -- IF NECESSARY
 //       Otherwise, we can remove this task as Fractal grabs fonts during build.
 function fonts() {
-    return src('public/font/**/*.{eot,svg,ttf,woff,woff2}')
+    return src('public/font/**/*.{eot,svg,ttf,woff,woff2}', { encoding: false })
     .pipe(dest('public/font'));
 }
 
@@ -148,12 +148,12 @@ function fafonts() {
     return src([
         'node_modules/@fortawesome/fontawesome-pro/webfonts/*.{eot,svg,ttf,woff,woff2}',
         'node_modules/@awesome.me/kit-3497d406e2/icons/webfonts/*.woff2'
-    ])
+    ], { encoding: false })
     .pipe(dest('public/font/FontAwesome'));
 }
 
 function copyFavicon() {
-    return src('src/favicon.ico')
+    return src('src/favicon.ico', { encoding: false })
     .pipe(dest('public/'));
 }
 
