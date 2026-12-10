@@ -165,11 +165,12 @@
         }
 	}
 	.quick-fact-wrapper {
+        background-color: $grey-e;
         h3, .h3 {
             color: $white;
         }
 		& ::after {
-			opacity:.25;
+			opacity:.5;
 		}
         &.blue-bg ::after {
 			opacity:.025;
