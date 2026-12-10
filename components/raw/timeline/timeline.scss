@@ -19,7 +19,7 @@ h3.timeline-section-header {
     }
 }
 
-h3.timeline-alt-section-header {
+h4.timeline-alt-section-header {
     font-family: 'Arsenal', 'Open Sans';
     color: $orange-a11y;
     font-size: 1.25rem;
@@ -133,7 +133,7 @@ h3.timeline-alt-section-header {
   }
   >.card {
       --bs-card-border-radius: 0;
-      --bs-card-border-width:4px;
+      --bs-card-border-width:0;
       --bs-card-border-color: #{$white-b};
       border-left: solid 4px $blue;
       >.card-body {
