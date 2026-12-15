@@ -160,9 +160,16 @@
 		color: $white;
 	}
     .quick-fact-wrapper.grey-bg {
+        background-color: $grey-b;
         .quick-facts-content p, h3, .h3 {
             color: $blue;
         }
+	}
+    .quick-fact-wrapper.blue-bg {
+        background-color: $blue;
+	}
+    .quick-fact-wrapper.orange-a11y-bg {
+        background-color: $orange-a11y;
 	}
 	.quick-fact-wrapper {
         background-color: $grey-e;
