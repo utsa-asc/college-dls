@@ -30261,8 +30261,8 @@
 	window.BUILD_INFO = {
 	    hash: '"9e55166"',
 	    branch: '"1179-gh-issue-quickfacts-darkmode-fixes"',
-	    date: '"2026-12-15T17:06:20.383Z"',
-	    timestamp: '1797354380384'
+	    date: '"2026-12-15T17:11:10.500Z"',
+	    timestamp: '1797354670500'
 	};
 
 	window.showBuildInfo = () => {
