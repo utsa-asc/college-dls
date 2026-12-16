@@ -30259,10 +30259,10 @@
 
 	// Build metadata injected during build process
 	window.BUILD_INFO = {
-	    hash: '"a8dcf5b"',
+	    hash: '"7a84b39"',
 	    branch: '"1179-gh-issue-quickfacts-darkmode-fixes"',
-	    date: '"2026-12-16T01:45:26.817Z"',
-	    timestamp: '1797385526817'
+	    date: '"2026-12-16T16:16:40.444Z"',
+	    timestamp: '1797437800445'
 	};
 
 	window.showBuildInfo = () => {
