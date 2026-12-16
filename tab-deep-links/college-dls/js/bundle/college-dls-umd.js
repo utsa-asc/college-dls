@@ -30261,8 +30261,8 @@
 	window.BUILD_INFO = {
 	    hash: '"d7b961d"',
 	    branch: '"tab-deep-links"',
-	    date: '"2026-12-16T01:16:04.423Z"',
-	    timestamp: '1797383764423'
+	    date: '"2026-12-16T01:16:29.945Z"',
+	    timestamp: '1797383789945'
 	};
 
 	window.showBuildInfo = () => {
