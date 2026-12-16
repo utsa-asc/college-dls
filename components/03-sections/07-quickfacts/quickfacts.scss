@@ -156,7 +156,10 @@
 
 /* Dark Mode - Component Styles - Quickfacts Styles */
 @include color-mode(dark) {
-    .quick-fact-wrapper {
+	.quick-fact-wrapper .quick-facts-content p {
+		color: $white;
+	}
+	.quick-fact-wrapper {
         background-color: $grey-e;
 
         h3, .h3 {
@@ -172,7 +175,7 @@
         }
 
         &.grey-bg {
-            background-color: $grey-b;
+            background-color: $grey;
 
             .quick-facts-content p, h3, .h3 {
                 color: $blue;
