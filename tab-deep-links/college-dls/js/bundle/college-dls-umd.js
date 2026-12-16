@@ -30259,10 +30259,10 @@
 
 	// Build metadata injected during build process
 	window.BUILD_INFO = {
-	    hash: '"d7b961d"',
+	    hash: '"b5cd445"',
 	    branch: '"tab-deep-links"',
-	    date: '"2026-12-16T01:16:38.834Z"',
-	    timestamp: '1797383798834'
+	    date: '"2026-12-16T02:25:03.647Z"',
+	    timestamp: '1797387903647'
 	};
 
 	window.showBuildInfo = () => {

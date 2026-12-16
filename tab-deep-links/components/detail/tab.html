@@ -239,13 +239,18 @@
 <h2 id="implementation-notes">Implementation Notes</h2>
 <p>This component may be big enough to promote to a section component.</p>
 <h3 id="linking-to-a-tab">Linking to a tab</h3>
-<p>Add a panel’s <code>id</code> to the page URL to open that tab on load: <code>page.html#tab-03</code>. Selecting a tab also updates the address bar, so the link can be copied from there. A link to any element with an <code>id</code> inside a panel opens that panel and scrolls to the element.</p>
+<p>Add a panel’s <code>id</code> to the page URL to open that tab on load. For example, <code>page.html#tab-03</code> opens the third tab in this preview. Selecting a tab also updates the address bar, so the easiest way to get a link is to select the tab and copy the address. A link to any element with an <code>id</code> inside a panel opens that panel and scrolls to the element.</p>
 <p>This behavior is in the “TAB DEEP LINKS” section of <code>src/js/bundle/college-dls-umd.js</code>. Without JavaScript, all panels are shown and the tabs act as jump links.</p>
 <h3 id="tab-ids">Tab ids</h3>
+<p>The CMS generates each tab’s <code>id</code> from its tab group and its position in that group, so ids stay unique when a page has more than one tab group. The ids in this preview (<code>tab-01</code>, <code>tab-02</code>) are samples and won’t match the ones on a CMS page.</p>
+<ul>
+<li>A link points to a position, not to specific content. Adding, removing or reordering tabs can make an existing link open a different tab.</li>
+<li>After changing the tab order, check and update any links to those tabs.</li>
+<li>To keep existing links working, add new tabs at the end.</li>
+</ul>
+<p>For developers working on the template:</p>
 <ul>
 <li>Each <code>id</code> must be unique on the page, including across multiple tab groups.</li>
-<li>Use lowercase letters, numbers and hyphens, starting with a letter, e.g. <code>admissions-deadlines</code>.</li>
-<li>Avoid ids based on position or title. Shared links break when an <code>id</code> changes.</li>
 <li>The tab link needs <code>id=&quot;{id}-tab&quot;</code>, <code>href=&quot;#{id}&quot;</code> and <code>aria-controls=&quot;{id}&quot;</code>. The panel needs <code>id=&quot;{id}&quot;</code> and <code>aria-labelledby=&quot;{id}-tab&quot;</code>.</li>
 </ul>
 
@@ -770,11 +775,11 @@
                                 <pre><span class="hljs-comment">/* components/02-components/04-tab/tab.scss */</span>
 <span class="hljs-comment">/* BEGIN tab.scss */</span>
 
-<span class="hljs-comment">/* Deep links: keep the target clear of the sticky header */</span>
+<span class="hljs-comment">/* Deep links: keep the target clear of the sticky header (up to 159px tall) */</span>
 <span class="hljs-selector-class">.tab-wrapper</span>,
 <span class="hljs-selector-class">.tab-wrapper</span> <span class="hljs-selector-class">.tab-pane</span>,
 <span class="hljs-selector-class">.tab-wrapper</span> <span class="hljs-selector-class">.tab-pane</span> <span class="hljs-selector-attr">[id]</span> {
-	scroll-<span class="hljs-attribute">margin-top</span>: <span class="hljs-number">115px</span>;
+	scroll-<span class="hljs-attribute">margin-top</span>: <span class="hljs-number">175px</span>;
 }
 
 <span class="hljs-comment">/* Without JavaScript, show every panel so the tabs work as jump links */</span>
@@ -4299,7 +4304,7 @@
                     <dt class="Tree-asideTerm">Built on:</dt>
                     <dd class="Tree-asideDescription">
                         
-                            <time datetime="2026-12-16T01:16:24.355Z">
+                            <time datetime="2026-12-16T02:24:54.602Z">
                                 12/16/2026
                             </time>
                         
