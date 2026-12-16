@@ -1,11 +1,11 @@
 /* components/02-components/04-tab/tab.scss */
 /* BEGIN tab.scss */
 
-/* Deep links: keep the target clear of the sticky header */
+/* Deep links: keep the target clear of the sticky header (up to 159px tall) */
 .tab-wrapper,
 .tab-wrapper .tab-pane,
 .tab-wrapper .tab-pane [id] {
-	scroll-margin-top: 115px;
+	scroll-margin-top: 175px;
 }
 
 /* Without JavaScript, show every panel so the tabs work as jump links */

@@ -41,7 +41,8 @@
 // }
 
 .sticky-header.active {
-	position: fixed;
+	/* sticky, not fixed: the header keeps its space, so the page doesn't jump and links land in the right place */
+	position: sticky;
 	left: 0;
 	right: 0;
 	top: 0;
@@ -50,6 +51,11 @@
 	animation: heightanimate;
 	-webkit-animation-duration: 1s;
 	animation-duration: 1s;
+}
+
+/* The admissions navigation sits inside a short <header>, so sticky would scroll away with it */
+#admissions-navigation.sticky-header.active {
+	position: fixed;
 }
 
 #main-header {
