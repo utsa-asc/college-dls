@@ -372,6 +372,69 @@ $(document).ready(function () {
         document.getElementById("form-search").addEventListener("submit", preventFormSubmit);
     }
     //End directory form     
+
+    // BEGIN: TAB DEEP LINKS
+    // Opens the matching tab when a page is loaded or linked to as page.html#tab-id.
+    // The hash can be the id of a panel, of a tab, or of anything inside a panel.
+    const tabTriggerSelector = '.tab-wrapper [data-bs-toggle="tab"]';
+
+    // Only run when there is a tab component on the page
+    if ($(tabTriggerSelector).length > 0) {
+        const getHashId = () => {
+            try {
+                return decodeURIComponent(window.location.hash.slice(1));
+            } catch (e) {
+                return ''; // malformed hash, e.g. "#%E0%A4%A"
+            }
+        };
+
+        const getTabForId = (id) => {
+            const el = id && document.getElementById(id);
+            if (!el) {
+                return null;
+            }
+            if (el.matches(tabTriggerSelector)) {
+                return el;
+            }
+            const pane = el.closest('.tab-wrapper .tab-pane');
+            return pane
+                ? Array.from(document.querySelectorAll(tabTriggerSelector)).find((tab) => tab.getAttribute('href') === '#' + pane.id)
+                : null;
+        };
+
+        const openTabFromHash = () => {
+            const id = getHashId();
+            const tab = getTabForId(id);
+            if (!tab) {
+                return;
+            }
+            const target = document.getElementById(id);
+            Tab.getOrCreateInstance(tab).show();
+
+            if (target === tab || target.matches('.tab-pane')) {
+                // Scroll to the top of the component so its heading and tabs stay visible.
+                // Set as a margin because the browser also jumps to the target during page load.
+                const wrapper = tab.closest('.tab-wrapper');
+                const offset = target.getBoundingClientRect().top - wrapper.getBoundingClientRect().top;
+                target.style.scrollMarginTop = (parseFloat(getComputedStyle(wrapper).scrollMarginTop) || 0) + offset + 'px';
+            }
+            target.scrollIntoView();
+            target.focus({ preventScroll: true }); // same as following a normal anchor link
+        };
+
+        // Keep the address bar on the open tab so it can be copied and shared.
+        // replaceState avoids a page jump and extra Back button steps.
+        document.addEventListener('shown.bs.tab', (event) => {
+            const tab = event.target;
+            if (tab.matches(tabTriggerSelector) && getTabForId(getHashId()) !== tab) {
+                window.history.replaceState(window.history.state, '', tab.getAttribute('href'));
+            }
+        });
+
+        window.addEventListener('hashchange', openTabFromHash);
+        openTabFromHash();
+    }
+    // END: TAB DEEP LINKS
 });
 
 // Reveal Search -- REBRAND
