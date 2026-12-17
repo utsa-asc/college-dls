@@ -8,7 +8,7 @@ A larger university footer with a full set of quick links and the stacked univer
 ## When to use it
 
 - Use it on university-level and campaign pages that need the quick links, such as Report Fraud, Title IX Reporting and Clery Information.
-- Do not use it on college or department sites. Use the [College](global-footer) or [Two Column](global-footer--two-col) footer.
+- Do not use it on college or department sites. Use the [College](global-footer) footer, or see [Choosing a variant](global-footer#footer-variants) for sites on older CMS templates.
 - Use it as the only global footer on the page.
 
 ## What it contains
@@ -47,7 +47,7 @@ The logo, copyright and policy links are centered below the columns at every wid
 - "Follow Us", "Contact Information" and "Quick Links" are `<h2>` headings. Do not change their level.
 - Keep the `aria-label` on each social icon. The icon has no other name.
 - White text on navy measures 16.2:1, and the light blue headings 11.7:1.
-- With keyboard focus, text links turn navy on light grey, social icons turn orange, and the logo gains an orange line below it. Do not remove these styles.
+- With keyboard focus, text links turn navy on light grey, social icons get an orange background, and the logo gains an orange line below it. Do not remove these styles.
 
 ## Dark mode
 

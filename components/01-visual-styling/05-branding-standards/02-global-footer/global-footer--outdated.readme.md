@@ -10,7 +10,7 @@
 | If the site | Use |
 | --- | --- |
 | Is a college or department site with a Site Footer | [College](global-footer) |
-| Belongs to one unit and needs its contact information in the footer | [Two Column](global-footer--two-col) |
+| Is on an older CMS template and belongs to one unit | [Two Column](global-footer--two-col) (WIP, check with the web team first) |
 | Is a university-level or campaign page | [Marketing](global-footer--marketing) |
 
 ## How to recognize it

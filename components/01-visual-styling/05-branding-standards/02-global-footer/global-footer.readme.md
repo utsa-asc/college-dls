@@ -7,8 +7,8 @@ Each variant has its own documentation page. This page covers the default, Colle
 
 | Variant | Use it when | Unit contact information |
 | --- | --- | --- |
-| **College** (default), [below](#college-footer) | The page already has a [Site Footer](site-footer) above it, or needs only the university footer. | None. The Site Footer supplies it. |
-| [**Two Column**](global-footer--two-col) | One unit owns the whole site and its contact information fits in a logo, social icons and three contact lines. | Yes, in the left column. |
+| **College** (default), [below](#college-footer) | The site is a college or department site on this design system. Place it below the [Site Footer](site-footer), or use it alone if the page needs only the university footer. | None. The Site Footer supplies it. |
+| [**Two Column**](global-footer--two-col) (WIP) | The site is on an older CMS template, one unit owns it, and its contact information fits in a logo, social icons and three contact lines. Not for college sites on this design system yet. | Yes, in the left column. |
 | [**Marketing**](global-footer--marketing) | The page is a university-level or campaign page that needs the larger set of university quick links. | None. |
 | [**Outdated**](global-footer--outdated) | Never on new work. Kept for reference. | None. |
 
@@ -63,7 +63,7 @@ None. All content is written in the template, and the variant reads no fields. T
 - The footer has no headings.
 - Keep the `aria-label` on each social icon. The icon has no other name.
 - White text on navy measures 16.2:1.
-- With keyboard focus, text links turn navy on light grey, social icons turn orange, and the logo gains an orange line below it. Do not remove these styles.
+- With keyboard focus, text links turn navy on light grey, social icons get an orange background, and the logo gains an orange line below it. Do not remove these styles.
 
 ### Dark mode
 

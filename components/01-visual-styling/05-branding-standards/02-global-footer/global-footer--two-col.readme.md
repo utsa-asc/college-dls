@@ -6,14 +6,14 @@
 
 One footer that combines a unit's own contact information with the required university information. A light column on the left belongs to the unit (college, department or office). A navy column on the right belongs to the university and is the same on every site.
 
-In this variant, only display the units contact and office information.  This footer is currently being designed to phase out the older full width site footers in use on older CMS templates.  Adoption into the college-dls sites will be saved for a later phase.
+In this variant, show only the unit's contact and office information. This footer is currently being designed to phase out the older full width site footers in use on older CMS templates. Adoption into the college-dls sites will be saved for a later phase.
 
 **Content authors:** read [When to use it](#two-col-when), [Unit fields](#two-col-unit-fields), [Content rules](#two-col-content-rules) and [Do and don't](#two-col-do-dont).
 **Developers:** read the whole page.
 
 <h2 id="two-col-when">When to use it</h2>
 
-Use it when one unit owns the whole site, and its contact information fits in a logo, social icons and contact lines. To compare it with the other footers, see [Choosing a variant](global-footer#footer-variants).
+Use it when the site is on an older CMS template, one unit owns the whole site, and its contact information fits in a logo, social icons and contact lines. To compare it with the other footers, see [Choosing a variant](global-footer#footer-variants).
 
 The Two Column variant **replaces both** the Site Footer and the College footer. Use one or the other approach across a whole site, not a mix.
 
@@ -92,7 +92,7 @@ Keep university content out of the unit column. Leave out "The University of Tex
 <h3 id="two-col-logo">Unit logo</h3>
 
 - Use an approved file from University Marketing.
-- The file should be an SVG, with blue lettering, a transparent background, a `viewBox` and no empty space around the artwork. Do not use PNG or JPG.  Alternatively the template should support regular text.
+- The file should be an SVG, with blue lettering, a transparent background, a `viewBox` and no empty space around the artwork. Do not use PNG or JPG. If there is no SVG, leave the logo empty and the name appears as text.
 - The logo displays about 20px tall. Its width follows from its proportions, and it shrinks to fit on narrow screens.
 - **If the unit name is longer than about 30 characters, leave the logo empty.** The name then appears as text, which wraps. A long one-line logo shrinks to about 11px tall on a 320px phone.
 - Do not recolor, crop, stretch or recreate a logo, and do not add a second one. If the unit has no approved file, leave the logo empty and use the name.

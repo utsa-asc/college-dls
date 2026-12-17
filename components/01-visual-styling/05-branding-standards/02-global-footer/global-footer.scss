@@ -365,6 +365,13 @@
     font-size: .875rem;
     line-height: 1.5;
 
+    // g-0 exists only in Bootstrap 5. Older CMS templates use Bootstrap 4,
+    // where the row's negative margins would cause sideways scrolling.
+    .row {
+        margin-right: 0;
+        margin-left: 0;
+    }
+
     &-unit,
     &-university {
         padding: 2.25rem 1.5rem;
