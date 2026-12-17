@@ -354,4 +354,185 @@
 }
 /* Dark Mode - Footer/Ankle END */
 
+/* Two Column variant */
+// Scoped to .footer-two-col. Do not put id="footer" on this variant: the
+// #footer rules above would override these styles.
+.footer-two-col {
+    --footer-two-col-bg: #{$white-b};
+    --footer-two-col-color: #{$blue};
+    --footer-two-col-accent: #{$orange-a11y};
+    --footer-two-col-focus: #{$orange-a11y};
+    font-size: .875rem;
+    line-height: 1.5;
+
+    // g-0 exists only in Bootstrap 5. Older CMS templates use Bootstrap 4,
+    // where the row's negative margins would cause sideways scrolling.
+    .row {
+        margin-right: 0;
+        margin-left: 0;
+    }
+
+    &-unit,
+    &-university {
+        padding: 2.25rem 1.5rem;
+        background-color: var(--footer-two-col-bg);
+        color: var(--footer-two-col-color);
+
+        p, li, address {
+            color: var(--footer-two-col-color);
+        }
+
+        a {
+            color: var(--footer-two-col-color);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+
+            &:hover, &:focus, &:active {
+                color: var(--footer-two-col-color);
+                background-color: transparent;
+                text-decoration-thickness: 2px;
+            }
+
+            &:focus-visible {
+                outline: 3px solid var(--footer-two-col-focus);
+                outline-offset: 2px;
+            }
+        }
+    }
+
+    // University column: navy in both color modes
+    &-university {
+        --footer-two-col-bg: #{$blue};
+        --footer-two-col-color: #{$white};
+        --footer-two-col-focus: #{$white};
+
+        hr {
+            margin: 1.125rem 0;
+            border-top: 1px dotted $blue-highlight;
+            opacity: 1;
+        }
+    }
+
+    &-name {
+        margin: 0 0 1.125rem;
+        color: var(--footer-two-col-color);
+        font-size: 1.5rem;
+        line-height: 1.15;
+
+        img {
+            display: block;
+            width: auto;
+            max-width: 100%;
+            height: 1.125rem;
+            object-fit: contain;
+            object-position: left center;
+        }
+    }
+
+    &-social,
+    &-contact,
+    &-links {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    &-social {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.125rem;
+        margin-bottom: 1.5rem;
+
+        a {
+            display: inline-flex;
+            font-size: 1.4375rem;
+            line-height: 1;
+            text-decoration: none;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+
+        // Font Awesome 7 icons are fixed width by default; use the glyph width
+        i {
+            --fa-width: auto;
+        }
+    }
+
+    &-contact {
+        li {
+            display: flex;
+            align-items: baseline;
+            margin-bottom: .375rem;
+        }
+
+        i {
+            flex-shrink: 0;
+            width: 1rem;
+            margin-right: .5rem;
+            color: var(--footer-two-col-accent);
+            text-align: center;
+        }
+
+        a, span {
+            min-width: 0;
+            overflow-wrap: anywhere;
+        }
+    }
+
+    &-copyright {
+        margin: 2.25rem 0 0;
+    }
+
+    &-logo {
+        display: inline-block;
+        margin-bottom: 1.5rem;
+
+        img {
+            width: 275px;
+            max-width: 100%;
+            height: auto;
+        }
+    }
+
+    &-links li {
+        margin-bottom: .5rem;
+    }
+
+    address {
+        margin: 0;
+        line-height: 1.8;
+    }
+
+    @include media-breakpoint-up(lg) {
+        &-unit,
+        &-university {
+            padding: 2.25rem;
+        }
+
+        // Pin the copyright line to the bottom of the unit column
+        &-copyright {
+            margin-top: auto;
+            padding-top: 2.25rem;
+        }
+    }
+}
+
+/* Dark Mode - Two Column variant */
+@include color-mode(dark) {
+    .footer-two-col {
+        --footer-two-col-bg: #{$grey-e};
+        --footer-two-col-color: #{$white};
+        --footer-two-col-accent: #{$orange};
+        --footer-two-col-focus: #{$orange};
+
+        // Same treatment as the college logo in site-navigation.scss
+        &-name img {
+            filter: grayscale(1) brightness(10) contrast(1);
+        }
+    }
+}
+/* Dark Mode - Two Column variant END */
+
 /* END global-footer.scss */

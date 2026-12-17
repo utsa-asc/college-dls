@@ -5,5 +5,34 @@
 	"default": "College",
 	"context": {
 		"text": "I am a global footer."
-	}
+	},
+	"variants": [
+		{
+			"name": "two-col",
+			"label": "Two Column",
+			"status": "wip",
+			"context": {
+				"unit": {
+					"name": "University College",
+					"logo": {
+						"src": "/college-dls/college/images/logos/University_College_Type_1Line_Blu.svg",
+						"alt": "University College"
+					},
+					"social": [
+						{ "icon": "facebook", "label": "University College on Facebook", "url": "#unit-facebook" },
+						{ "icon": "x-twitter", "label": "University College on X", "url": "#unit-x" },
+						{ "icon": "youtube", "label": "University College on YouTube", "url": "#unit-youtube" },
+						{ "icon": "instagram", "label": "University College on Instagram", "url": "#unit-instagram" }
+					],
+					"contact": {
+						"location": "Building Name, Suite 0.000",
+						"mapUrl": "https://map.utsa.edu/",
+						"phone": "210-555-0100",
+						"phoneLink": "+12105550100",
+						"email": "your-college-email@utsa.edu"
+					}
+				}
+			}
+		}
+	]
 }
