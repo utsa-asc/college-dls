@@ -31,8 +31,10 @@ Quickfacts has a full set of color variations:
 
 - Default: white background with orange stat and blue text
 - Grey (Alt): grey background with orange stat and blue text
-- Orange: orange background with white stat and blue text
+- Orange: orange background with blue stat and white text
 - Blue: blue background with orange stat and white text
+
+In dark mode, the default variant uses a near-black background with an orange stat and white text. The grey, orange and blue variants keep a grey, orange or blue background and the same stat and text colors as in light mode.
 
 ## Media Requirements
 
