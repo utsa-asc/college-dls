@@ -30261,8 +30261,8 @@
 	window.BUILD_INFO = {
 	    hash: '"a3887ae"',
 	    branch: '"site-footer-two-col"',
-	    date: '"2026-12-17T01:06:30.914Z"',
-	    timestamp: '1797469590914'
+	    date: '"2026-12-17T01:12:14.757Z"',
+	    timestamp: '1797469934757'
 	};
 
 	window.showBuildInfo = () => {
