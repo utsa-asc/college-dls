@@ -1,0 +1,88 @@
+<!-- Footer: Two Column -->
+<footer class="footer-two-col">
+    <div class="container-fluid px-0">
+        <div class="row g-0">
+            <!-- Column 1: unit (college, department or office) -->
+            <div class="col-lg-8 col-xl-9 footer-two-col-unit d-flex flex-column">
+                <h2 class="footer-two-col-name">
+                    {{#if unit.logo.src}}
+                    <img src="{{path unit.logo.src}}" alt="{{#if unit.logo.alt}}{{unit.logo.alt}}{{else}}{{unit.name}}{{/if}}" />
+                    {{else}}
+                    {{unit.name}}
+                    {{/if}}
+                </h2>
+                {{#if unit.social}}
+                <ul class="footer-two-col-social">
+                    {{#each unit.social}}
+                    <li>
+                        <a href="{{url}}" aria-label="{{label}}"><i class="fa-brands fa-{{icon}}" aria-hidden="true"></i></a>
+                    </li>
+                    {{/each}}
+                </ul>
+                {{/if}}
+                {{#if unit.contact}}
+                <ul class="footer-two-col-contact">
+                    {{#if unit.contact.location}}
+                    <li>
+                        <i class="fa-solid fa-map" aria-hidden="true"></i>
+                        {{#if unit.contact.mapUrl}}<a href="{{unit.contact.mapUrl}}">{{unit.contact.location}}</a>{{else}}<span>{{unit.contact.location}}</span>{{/if}}
+                    </li>
+                    {{/if}}
+                    {{#if unit.contact.phone}}
+                    <li>
+                        <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                        {{#if unit.contact.phoneLink}}<a href="tel:{{unit.contact.phoneLink}}">{{unit.contact.phone}}</a>{{else}}<span>{{unit.contact.phone}}</span>{{/if}}
+                    </li>
+                    {{/if}}
+                    {{#if unit.contact.email}}
+                    <li>
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        <a href="mailto:{{unit.contact.email}}">{{unit.contact.email}}</a>
+                    </li>
+                    {{/if}}
+                </ul>
+                {{/if}}
+                <p class="footer-two-col-copyright">&copy; 2026 The University of Texas at San Antonio</p>
+            </div>
+            <!-- Column 2: university. Hard-coded, identical on every site. Do not turn into fields. -->
+            <div class="col-lg-4 col-xl-3 footer-two-col-university">
+                <a class="footer-two-col-logo" href="https://www.utsa.edu/">
+                    <img src="{{path '/college-dls/utsa/images/ut-sanantonio-reg-logo-web.svg'}}" alt="UT San Antonio home" width="1908" height="331" />
+                </a>
+                <ul class="footer-two-col-social">
+                    <li>
+                        <a href="https://facebook.com/utsa" aria-label="UT San Antonio on Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                    </li>
+                    <li>
+                        <a href="https://x.com/utsa" aria-label="UT San Antonio on X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+                    </li>
+                    <li>
+                        <a href="https://youtube.com/user/utsa" aria-label="UT San Antonio on YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                    </li>
+                    <li>
+                        <a href="https://linkedin.com/school/the-university-of-texas-at-san-antonio/" aria-label="UT San Antonio on LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+                    </li>
+                    <li>
+                        <a href="https://instagram.com/utsa/" aria-label="UT San Antonio on Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                    </li>
+                </ul>
+                <nav aria-label="University policies and resources">
+                    <ul class="footer-two-col-links">
+                        <li><a href="https://www.utsa.edu/safety/">Emergency Response Guide</a></li>
+                        <li><a href="https://www.utsa.edu/hop/">Policies</a></li>
+                        <li><a href="https://www.utsa.edu/accessibility/">Web Accessibility</a></li>
+                        <li><a href="https://www.utsa.edu/requiredlinks/">Required Links</a></li>
+                        <li><a href="https://www.utsystem.edu/">UT System</a></li>
+                    </ul>
+                </nav>
+                <hr />
+                <address>
+                    <span class="d-inline-block">One UTSA Circle</span>
+                    <span class="d-inline-block">San Antonio, TX 78249</span><br />
+                    Information: <a href="tel:+12104584011">210-458-4011</a>
+                </address>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- End Footer: Two Column -->
