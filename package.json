@@ -63,7 +63,7 @@
     "sass": "1.82.0"
   },
   "overrides": {
-    "axios": "^1.20.0",
+    "axios": "^1.23.0",
     "braces": "^3.0.3",
     "gulp-better-rollup": {
       "rollup": "^1||^2||^3"
